@@ -14,7 +14,7 @@ export default function Home() {
           <a href="#live">Live demo</a>
           <a href="#crypto">Cryptography</a>
           <a href="#properties">Properties</a>
-          <a href="#pitches">Pitch</a>
+          <a href="/one-pager">One-pager</a>
         </div>
       </nav>
 
@@ -117,11 +117,11 @@ export default function Home() {
             </div>
           </div>
           <div style={{ marginTop: 24, display: "flex", gap: 12, flexWrap: "wrap" }}>
-            <a className="btn btn-primary" href="#live">
-              ← Back to the live demo
+            <a className="btn btn-primary" href="/one-pager">
+              ↓ Pre-seed one-pager
             </a>
-            <a className="btn btn-ghost" href="#crypto">
-              Re-read the mathematics
+            <a className="btn btn-ghost" href="#live">
+              Back to the live demo
             </a>
           </div>
         </div>
